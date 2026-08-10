@@ -1,9 +1,9 @@
 # HABDLES SPEECH RELATED FUNCTIONALITY
-import pyttsx3
 
-engine = pyttsx3.init()
+import pyttsx3
 
 
 def speak(text):
+    engine = pyttsx3.init()
     engine.say(text)
     engine.runAndWait()
